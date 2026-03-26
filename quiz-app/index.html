@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bash Scripting Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <header id="quiz-header">
+            <h1>Bash Scripting Quiz</h1>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+            <p id="question-count">Question 1 of 50</p>
+        </header>
+
+        <main id="quiz-area">
+            <h2 id="question-text"></h2>
+            <div id="options-container" class="options-grid"></div>
+            <div id="next-container">
+                <button id="next-btn" class="btn primary-btn hidden">Next Question &rarr;</button>
+            </div>
+        </main>
+
+        <div id="result-area" class="hidden">
+            <h2 id="final-score-title">Quiz Completed!</h2>
+            <p id="final-score-text">You scored <span id="score">0</span> out of <span id="total">50</span>.</p>
+            <div class="score-circle">
+                <span id="score-percentage">0%</span>
+            </div>
+            <button id="restart-btn" class="btn primary-btn">Try Again</button>
+        </div>
+    </div>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
