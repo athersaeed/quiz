@@ -3,35 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bash Scripting Quiz</title>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>CP367 Quiz Practice</title>
+    <meta name="description" content="Interactive quiz covering SSH, Mosh, Screen, Tmux, Bash Debugging, Threads in C, Git/GitHub, and Threading Architecture.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="glass-container">
         <header id="quiz-header">
-            <h1>Bash Scripting Quiz</h1>
+            <h1>CP367 Quiz Practice</h1>
+            <div id="section-badge" class="section-badge"></div>
             <div class="progress-bar">
                 <div class="progress" id="progress"></div>
             </div>
-            <p id="question-count">Question 1 of 50</p>
+            <p id="question-count">Question 1 of 90</p>
         </header>
 
         <main id="quiz-area">
             <h2 id="question-text"></h2>
             <div id="options-container" class="options-grid"></div>
-            <div id="next-container">
-                <button id="next-btn" class="btn primary-btn hidden">Next Question &rarr;</button>
+
+            <div id="hint-container" class="hint-container hidden">
+                <div class="hint-icon">💡</div>
+                <p id="hint-text"></p>
+            </div>
+
+            <div id="controls-container" class="controls-container">
+                <button id="prev-btn" class="btn nav-btn hidden">&larr; Previous</button>
+                <button id="hint-btn" class="btn hint-btn">Show Hint 💡</button>
+                <button id="next-btn" class="btn primary-btn hidden">Next &rarr;</button>
             </div>
         </main>
 
         <div id="result-area" class="hidden">
             <h2 id="final-score-title">Quiz Completed!</h2>
-            <p id="final-score-text">You scored <span id="score">0</span> out of <span id="total">50</span>.</p>
+            <p id="final-score-text">You scored <span id="score">0</span> out of <span id="total">90</span>.</p>
             <div class="score-circle">
                 <span id="score-percentage">0%</span>
             </div>
-            <button id="restart-btn" class="btn primary-btn">Try Again</button>
+            <div class="result-breakdown" id="result-breakdown"></div>
+            <div class="result-actions">
+                <button id="review-btn" class="btn secondary-btn">Review Answers 📝</button>
+                <button id="restart-btn" class="btn primary-btn">Try Again 🔄</button>
+            </div>
         </div>
     </div>
     <script src="data.js"></script>
